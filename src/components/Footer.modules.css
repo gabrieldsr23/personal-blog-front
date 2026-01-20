@@ -1,0 +1,14 @@
+footer{
+    background-color: #044204;
+    color: #faf0da;
+    height: 80px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}

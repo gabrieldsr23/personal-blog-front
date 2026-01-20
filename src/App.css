@@ -1,0 +1,10 @@
+.main{
+  margin: 0;
+  padding: 0;
+}
+
+.nav-content{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}

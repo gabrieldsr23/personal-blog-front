@@ -1,0 +1,11 @@
+.content{
+    color: #044204;
+    font-size: 25px;
+    height: 500px;
+    width: 60%;
+    margin-left: 100px;
+}
+
+.contentTitle{
+    text-align: center;
+}

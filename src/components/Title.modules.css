@@ -1,0 +1,22 @@
+.title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.25rem;
+  padding: 1rem;
+  height: 120px;
+  background-color: #044204;
+  color: #faf0da;
+  margin: 0;
+}
+
+.titleh1{
+    font-size: 3.5rem;
+    margin: 0 0 0.25rem 0;
+}
+
+.title label{
+    margin: 0;
+}

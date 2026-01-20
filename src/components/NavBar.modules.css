@@ -1,0 +1,30 @@
+div{
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 300px;
+    background-color: #044204;
+    justify-items: center;
+}
+
+li a {
+  display: block;
+  color: #faf0da;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+ul h1{
+    color: #faf0da;
+}
+
+/* Change the link and background color on hover */
+li a:hover {
+  background-color: #faf0da;
+  color: #012501;
+}
